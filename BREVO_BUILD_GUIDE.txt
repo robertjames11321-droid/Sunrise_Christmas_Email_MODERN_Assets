@@ -1,0 +1,24 @@
+SUNRISE TECHNOLOGIES – CHRISTMAS EMAIL (MODERN / DEV VERSION) – BREVO BUILD GUIDE
+Send from: info@sunrisetechs.com  (verify sunrisetechs.com + DKIM/DMARC in Brevo first)
+Subject: Merry Christmas from Sunrise Technologies
+Preview text: $ sunrise deploy 2027 – thank you for building with us in 2026.
+Email background colour in Brevo: #08080d
+List: "SEND – Brevo list" tab of Sunrise_Contacts_Cleaned_23Dec2026.xlsx (remove stuart@grealymotors.com.au)
+
+Build top to bottom (600px):
+1. Image – sections/s01_header.png
+2. Image – sections/s02_hero.png  (alt: Merry Christmas. And a happy new year. Here's to 2027.)
+3. Image – sections/s03_terminal.png  (alt: Year in review 2026 – shipped. Deploying 2027 with joy, rest and success.)
+4. Message – TEXT block on dark (white heading, grey #a9a9bf body):
+   Heading: Thank you for building with us in 2026.
+   Para 1: To our clients, partners and friends – thank you for trusting us with your ideas this year. From AI agents and SaaS platforms to blockchain builds and software for whole industries, 2026 was a year of building things together.
+   Para 2: We wish you and your family a joyful Christmas, a well-earned rest, and a bright and successful 2027.
+5. Title text: // the sunrise family  –  One team. Four brands.
+6. 2 x 2 columns, linked images:
+   pieces/brand_sunrise.png -> https://www.sunrisetechs.com/
+   pieces/brand_blockchain.png -> https://blockchaintechs.io/
+   pieces/brand_towexperts.png -> https://www.towexperts.com.au/
+   pieces/brand_findtowtrucks.png -> https://findtowtrucks.com.au/  (REPLACE stand-in logo)
+7. Image – pieces/signature_block.png (link LinkedIn)
+8. Footer text + Brevo unsubscribe link.
+Test to Outlook + Gmail (some clients invert dark emails – check both).
